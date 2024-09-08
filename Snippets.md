@@ -1,11 +1,14 @@
 Snippets will be displayed in the rating editor page in which administrators can monitor the ratings and import/export snippets while raters can give ratings for a list of snippets.
 Both raters and administrators can change from vertical to horizontal layout back and forth with a toggle button above the language selector.
 
-![image](https://github.com/user-attachments/assets/7e915353-5b05-4618-a757-77a23be473f5)
-*The vertical layout*
+| ![image](https://github.com/user-attachments/assets/7e915353-5b05-4618-a757-77a23be473f5) |
+|:--:| 
+| *Vertical layout* |
 
-![image](https://github.com/user-attachments/assets/7a9e51fc-4bdc-43bf-856e-4a566abfee92)
-*The horizontal layout*
+
+| ![image](https://github.com/user-attachments/assets/7a9e51fc-4bdc-43bf-856e-4a566abfee92) |
+|:--:| 
+| *Horizontal layout* |
 
 However, some of the functionalities will only be displayed to administrators but not to raters. 
 On the other hand, administrators can neither give a rating nor change the ratings and answers of raters.
