@@ -1,4 +1,4 @@
-### [Datasets](https://github.com/ductnguyen12/code-annotation/wiki/Datasets)
-### [Snippets](https://github.com/ductnguyen12/code-annotation/wiki/Snippets)
-### [Demographic questions](https://github.com/ductnguyen12/code-annotation/wiki)
-### [Demographic question groups](https://github.com/ductnguyen12/code-annotation/wiki)
+### [Dataset](https://github.com/ductnguyen12/code-annotation/wiki/Datasets)
+### [Snippet](https://github.com/ductnguyen12/code-annotation/wiki/Snippets)
+### [Snippet Question](https://github.com/ductnguyen12/code-annotation/wiki/Snippet-Question)
+### [Demographic Question](https://github.com/ductnguyen12/code-annotation/wiki)
