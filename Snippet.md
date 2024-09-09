@@ -57,6 +57,54 @@ Old snippets will be deleted as well as their ratings, questions, and solutions 
 
 ![import-snippets](https://github.com/ductnguyen12/code-annotation/assets/46442277/867d38dd-574f-4efd-abdb-f5034f27e229)
 
+Source code files can be imported together with a metadata files in json format to create snippet questions.
+Administrators only need to select both source code files and metadata files to import to our application.
+In this case, for each source code file, there is a metadata json file that has the same name as the source code file but different extension part. For example, the source code filename is "memory.cc", the metadata filename should be "memory.cc.json".
+
+The structure of the metadata json file should follow this schema:
+
+`json
+{
+  "path": "<source-code-file-name>",
+  "fromLine": 1,
+  "toLine": 100,
+  "priority": 2,
+  "correctRating": null,
+  "attentionCheck": false,
+  "questions": [
+    {
+      "content": "<question-content>",
+      "type": "SINGLE_CHOICE",
+      "answer": {
+        "options": [
+          "option 1",
+          "option 2"
+        ],
+        "attributes": [],
+        "correctChoices": []
+      },
+      "priority": 1,
+      "hidden": false
+    }
+  ]
+}
+`
+
+* **path**: The source code filename (e.g. memory.cc)
+* **fromLine**: From which line number the highlighter should display.
+* **toLine**: To which line number the highlighter should display.
+* **priority**: The order to determine which snippet should be display first. They will be sorted in ascending order.
+* **correctRating**: If this snippet is an attention check (**attentionCheck** = true), **correctRating** will be a number that is a correct answer.
+* **attentionCheck**: whether this snippet is an attention check.
+* **questions**: list of snippet questions.
+* **questions[i].content**: The content of the snippet question (mandatory).
+* **questions[i].type**: The type of the snippet question (mandatory).
+* **questions[i].priority**: The priority of question (not mandatory).
+* **questions[i].hidden**: whether this question is a hidden question (not mandatory).
+* **questions[i].answer.options**: The list of options for raters to choose from (mandatory if this is a choice-question).
+* **questions[i].answer.correctChoices**: The list of indexes of correct options (not mandatory).
+* **questions[i].answer.attributes**: The list of attributes of a RATING question (mandatory if this is a rating question).
+
 Administrators can also export all snippets to local disk.
 
 ![export-snippets](https://github.com/ductnguyen12/code-annotation/assets/46442277/41ec4c45-1fdd-4967-a558-4cd6d673e936)
