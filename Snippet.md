@@ -63,7 +63,7 @@ In this case, for each source code file, there is a metadata json file that has 
 
 The structure of the metadata json file should follow this schema:
 
-`json
+```json
 {
   "path": "<source-code-file-name>",
   "fromLine": 1,
@@ -88,7 +88,7 @@ The structure of the metadata json file should follow this schema:
     }
   ]
 }
-`
+```
 
 * **path**: The source code filename (e.g. memory.cc)
 * **fromLine**: From which line number the highlighter should display.
