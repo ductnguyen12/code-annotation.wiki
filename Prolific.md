@@ -10,9 +10,9 @@ In order to do that, administrators first need to create a study in [Prolific's 
 
 The second step is linking our dataset to that study by modifying 3 fields in the dataset configuration:
 
-* Rater management: change to PROLIFIC.
-* Complete code: change to the one that is from the Prolific's study. This one is for redirecting raters back to Prolific after they finish the survey on our application.
-* API token: change to the Prolific's API token of the user who created that study in Prolific app. 
+* **Rater management**: change to PROLIFIC.
+* **Complete code**: change to the one that is from the Prolific's study. This one is for redirecting raters back to Prolific after they finish the survey on our application.
+* **API token**: change to the Prolific's API token of the user who created that study in Prolific app. 
 This information is required for monitoring submission status in the dataset overview page.
 
 ![image](https://github.com/user-attachments/assets/024998b9-a24f-4023-b2ff-0810796d2c50)
