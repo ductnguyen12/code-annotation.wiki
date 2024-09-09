@@ -30,13 +30,13 @@ If the local raters management is used, raters will be redirected to a _goodbye_
 The interface for administrators is more complicated than for raters.
 There are a couple of buttons next to the _Snippets_ text that allows administrators to add a snippet from github, add an attention check snippet, delete snippet, and import/export snippets of this dataset.
 
-2.1. Add a snippet from Github
+### 2.1. Add a snippet from Github
 
 A dialog will be displayed to specify which part of a file in Github you would like to add as a snippet to this dataset.
 
 ![image](https://github.com/ductnguyen12/code-annotation/assets/46442277/98a1b1ab-f40f-4453-a6f1-ecaf2c07f933)
 
-2.2. Add an attention check snippet
+### 2.2. Add an attention check snippet
 
 This feature will clone the current snippet and mark it for attention check.
 The tool also assign the attention check snippet a random value as the correct rating.
@@ -45,12 +45,12 @@ If a rater selects an incorrect rating for a given attention check snippet, that
 
 ![image](https://github.com/ductnguyen12/code-annotation/assets/46442277/323711eb-0f8e-4df4-8ef1-d475e6de47cb)
 
-2.3. Delete snippet
+### 2.3. Delete snippet
 
 The feature allows administrators to delete the current snippet.
 All snippet questions and their solutions and the snippet rating will be deleted as well.
 
-2.4. Import / Export
+### 2.4. Import / Export
 
 The tool supports administrators to upload a couple of snippet files or a zip file of all snippets to a dataset.
 Old snippets will be deleted as well as their ratings, questions, and solutions of raters.
